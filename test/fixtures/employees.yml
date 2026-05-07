@@ -1,0 +1,19 @@
+alex:
+  company: acme
+  first_name: Alex
+  last_name: Rivera
+  email: alex@acme.example
+  title: Engineer
+  department: Product
+  hired_on: 2026-01-10
+  status: active
+
+jordan:
+  company: globex
+  first_name: Jordan
+  last_name: Lee
+  email: jordan@globex.example
+  title: Manager
+  department: Operations
+  hired_on: 2026-02-15
+  status: inactive

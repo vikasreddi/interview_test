@@ -1,0 +1,11 @@
+acme:
+  name: Acme Inc
+  legal_name: Acme Incorporated
+  domain: acme.example
+  active: true
+
+globex:
+  name: Globex
+  legal_name: Globex Corporation
+  domain: globex.example
+  active: true
